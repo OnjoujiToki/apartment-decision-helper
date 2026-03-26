@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --bg: #f2ede3;
+  --panel: rgba(255, 249, 240, 0.84);
+  --panel-strong: rgba(255, 249, 240, 0.98);
+  --text: #4f433c;
+  --text-h: #1e1915;
+  --muted: #7a6f65;
+  --border: rgba(88, 70, 58, 0.14);
+  --accent: #c65a3a;
+  --accent-soft: rgba(198, 90, 58, 0.14);
+  --accent-strong: #7f371f;
+  --button-bg: rgba(255, 249, 240, 0.8);
+  --button-border: rgba(88, 70, 58, 0.18);
+  --danger: #b33a2c;
+  --shadow-soft: 0 20px 45px rgba(70, 51, 41, 0.08);
+  --sans: 'IBM Plex Sans', sans-serif;
+  --heading: 'Space Grotesk', sans-serif;
+  --mono: 'SFMono-Regular', Consolas, monospace;
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(198, 90, 58, 0.14), transparent 28%),
+    radial-gradient(circle at top right, rgba(73, 96, 120, 0.08), transparent 26%),
+    linear-gradient(180deg, #f5f0e6 0%, #eee8de 100%);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--text-h);
+  font-family: var(--heading);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 5vw, 5.4rem);
+  letter-spacing: -0.05em;
+  max-width: 10ch;
+}
+
+h2 {
+  font-size: clamp(1.3rem, 2vw, 1.8rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 0.35rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+p,
+ul {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid rgba(198, 90, 58, 0.42);
+  outline-offset: 2px;
+}
